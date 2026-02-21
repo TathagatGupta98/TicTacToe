@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="src/style.css" />
+  </head>
+  <body class="bg-gray-100 h-screen flex flex-col items-center justify-center font-sans text-gray-800">
+
+    <h1 class="text-4xl font-bold text-blue-600 mb-4">Tic-Tac-Toe</h1>
+
+    <h2 id="status" class="text-xl font-semibold mb-6">Turn: Player 1</h2>
+
+    <div id="board" class="grid grid-cols-3 gap-2 bg-gray-700 p-2 rounded-lg mb-8 shadow-lg">
+      
+      <div id="cell-0" class="cell w-24 h-24 bg-white flex items-center justify-center text-6xl font-bold cursor-pointer hover:bg-gray-200 rounded"></div>
+      <div id="cell-1" class="cell w-24 h-24 bg-white flex items-center justify-center text-6xl font-bold cursor-pointer hover:bg-gray-200 rounded"></div>
+      <div id="cell-2" class="cell w-24 h-24 bg-white flex items-center justify-center text-6xl font-bold cursor-pointer hover:bg-gray-200 rounded"></div>
+      <div id="cell-3" class="cell w-24 h-24 bg-white flex items-center justify-center text-6xl font-bold cursor-pointer hover:bg-gray-200 rounded"></div>
+      <div id="cell-4" class="cell w-24 h-24 bg-white flex items-center justify-center text-6xl font-bold cursor-pointer hover:bg-gray-200 rounded"></div>
+      <div id="cell-5" class="cell w-24 h-24 bg-white flex items-center justify-center text-6xl font-bold cursor-pointer hover:bg-gray-200 rounded"></div>
+      <div id="cell-6" class="cell w-24 h-24 bg-white flex items-center justify-center text-6xl font-bold cursor-pointer hover:bg-gray-200 rounded"></div>
+      <div id="cell-7" class="cell w-24 h-24 bg-white flex items-center justify-center text-6xl font-bold cursor-pointer hover:bg-gray-200 rounded"></div>
+      <div id="cell-8" class="cell w-24 h-24 bg-white flex items-center justify-center text-6xl font-bold cursor-pointer hover:bg-gray-200 rounded"></div>
+      
+    </div>
+
+    <button id="resetBtn" class="bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-6 rounded shadow transition duration-200">
+      Restart Game
+    </button>
+
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>
